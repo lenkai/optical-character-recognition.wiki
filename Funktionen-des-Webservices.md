@@ -105,7 +105,7 @@ Gibt die Getränkepreise einer Bar zurück, enthalten sind folgende Daten:
 
 ## list_drinks
 
-Gibt die Getränkepreise einer Bar zurück, enthalten sind folgende Daten:
+Gibt die alle vorhandenen Getränke der Datenbank zurück
 - id
 - name
 - drink_description
