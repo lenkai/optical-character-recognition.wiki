@@ -5,6 +5,7 @@ Im nachfolgenden Artikel ist eine Übersicht aller Funktionen der "Server-API" z
 `https://lennartkaiser.de/ocr/<method>.php?<parameters>`
 
 `<method>`: Name der Methode
+
 `<parameters>`: Parameter zum Beispiel barid=1,xyz=abc
 
 **Ausgabe:** JSON in Form eines Strings. Im JSON-Objekt gibt es das `results` array und den `status`-String.
