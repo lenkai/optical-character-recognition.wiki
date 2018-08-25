@@ -27,10 +27,7 @@ Gibt eine Liste mit allen Bars zurück enthalten sind folgende Daten:
 - name
 - logo_url
 
----
-**NOTE**
 Bei weiteren benötigten Informationen für alle Bars bitte **list_bars** aufrufen, für Informationen einer Bar **bar_details**
----
 
 **Parameter**: keine
 
@@ -133,10 +130,7 @@ Gibt die Getränkepreise einer Bar zurück, enthalten sind folgende Daten:
 - `prices`: Komma-seperiertes Array mit allen Preisen in cent
 - `description`: Komma-seperiertes Array mit allen Beschreibungen
 
----
-**NOTE**
 Alle Arrays müssen die gleiche Länge haben, falls ein Wert nicht gesetzt werden soll z.B. `description` **dennoch** einfach Kommata einfügen, also z.B.: `",,"` für drei leere Beschreibungen
----
 
 **Beispiel-Aufruf:**
 `https://lennartkaiser.de/ocr/modify_prices.php?barid=1&password=654545&deleteothers=0&drink_ids=1,2&quantities=500,200&prices=440,320&description=Test,`
