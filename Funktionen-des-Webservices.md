@@ -25,6 +25,7 @@ Beispiel:
 Gibt eine Liste mit allen Bars zurück enthalten sind folgende Daten:
 - id
 - name
+- description
 - logo_url
 
 Bei weiteren benötigten Informationen für alle Bars bitte **list_bars** aufrufen, für Informationen einer Bar **bar_details**
