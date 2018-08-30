@@ -18,7 +18,7 @@ Beispiel:
 
 ## Beispiel einer Abfrage in Kotlin, ohne externe Bibliotheken:
 
-`
+```kotlin
 //Network Request
 val url = "https://lennartkaiser.de/ocr/list_bars_overview.php"
 val obj = URL(url)
@@ -42,7 +42,7 @@ with(obj.openConnection() as HttpURLConnection) {
 	val results = jsonObj.getJSONArray("results")
 	return results
 }
-`
+```
 
 ***
 
