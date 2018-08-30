@@ -18,29 +18,29 @@ Beispiel:
 
 ## Beispiel einer Abfrage in Kotlin, ohne externe Bibliotheken:
 
-//Network Request
-val url = "https://lennartkaiser.de/ocr/list_bars_overview.php"
-val obj = URL(url)
-val response = StringBuffer()
+> //Network Request
+> val url = "https://lennartkaiser.de/ocr/list_bars_overview.php"
+> val obj = URL(url)
+> val response = StringBuffer()
 
-with(obj.openConnection() as HttpURLConnection) {
-	//default is GET
-	//requestMethod = "GET"
-	
-	BufferedReader(InputStreamReader(inputStream)).use {
-		var inputLine = it.readLine()
-		while (inputLine != null) {
-			response.append(inputLine)
-			inputLine = it.readLine()
-		}
-		println(response.toString())
-	}
-	
-	//Create a JSONObject from the String and returns the results JSONArray
-	val jsonObj = JSONObject(response.substring(response.indexOf("{"), response.lastIndexOf("}") + 1))
-	val results = jsonObj.getJSONArray("results")
-	return results
-}
+> with(obj.openConnection() as HttpURLConnection) {
+> 	//default is GET
+> 	//requestMethod = "GET"
+> 	
+> 	BufferedReader(InputStreamReader(inputStream)).use {
+> 		var inputLine = it.readLine()
+> 		while (inputLine != null) {
+> 			response.append(inputLine)
+> 			inputLine = it.readLine()
+> 		}
+> 		println(response.toString())
+> 	}
+> 	
+> 	//Create a JSONObject from the String and returns the results JSONArray
+> 	val jsonObj = JSONObject(response.substring(response.indexOf("{"), response.lastIndexOf("}") + 1))
+> 	val results = jsonObj.getJSONArray("results")
+> 	return results
+> }
 
 ***
 
