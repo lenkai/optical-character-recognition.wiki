@@ -17,5 +17,5 @@ Als nächstes müssen die Getränke und deren Preise aus den Textblöcken bestim
 ### Ablauf
 1. Aufteilung der Textblöcke zur linken (Getränke) und rechten (Preise) Hälfte
 2. Sortierung der Textblöcke in den Hälften nach der Y-Koordinate
-3. Entfernen von Textabsätzen die nicht in das Getränkeschema (vorhanden in Datenbank) und das Preisschema passen
+3. Entfernen von Textabsätzen die nicht in das Getränkeschema (vorhanden in der Datenbank) und das Preisschema passen
 4. Zuordnung der Getränke zu den Preisen ausgehend von von der Reihenfolge in den zwei Hälften
