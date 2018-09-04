@@ -167,3 +167,27 @@ Alle Arrays müssen die gleiche Länge haben, falls ein Wert nicht gesetzt werde
 - Wrong password : Falsches Passwort übergeben
 - Different length of array : Falsche Arraylänge / Parameter fehlt komplett
 - None-numeric number in URL : Keine Passwort was aus Zahlen besteht / Bar ID
+
+## modify_prices_by_names
+
+Ändert die Getränkedaten einer Bar.
+
+**Parameter**:
+- `barid`: Bar ID der Bar die abgefragt wird
+- `password`: Bar Passwort der Bar die abgefragt wird
+- `deleteothers`: Sollen alle Getränke die vorher für die Bar eingetragen waren gelöscht werden? [0|1]
+- `drinks`: Komma-seperiertes Array mit allen Drinknamen, wenn der Name bisher nicht in der Datenbank existiert, wird er erstellt!
+- `quantities`: Komma-seperiertes Array mit allen Mengenangaben in ml
+- `prices`: Komma-seperiertes Array mit allen Preisen in cent
+- `description`: Komma-seperiertes Array mit allen Beschreibungen
+
+Alle Arrays müssen die gleiche Länge haben, falls ein Wert nicht gesetzt werden soll z.B. `description` **dennoch** einfach Kommata einfügen, also z.B.: `",,"` für drei leere Beschreibungen
+
+**Beispiel-Aufruf:**
+`https://lennartkaiser.de/ocr/modify_prices.php?barid=1&password=654545&deleteothers=0&drinks=Bier,ColaBier&quantities=500,200&prices=440,320&description=Test,`
+
+**status Codes:**
+- OK
+- Wrong password : Falsches Passwort übergeben
+- Different length of array : Falsche Arraylänge / Parameter fehlt komplett
+- None-numeric number in URL : Keine Passwort was aus Zahlen besteht / Bar ID
