@@ -5,9 +5,9 @@ Im nachfolgenden Artikel geht es um die Preiserkennung aus einem Foto einer Getr
 Durch das Klicken des Buttons "Getränkekarte hochladen" wird man an eine Camera-Activity weitergeleitet,
 in der man ein Bild von der gewünschten Getränkekarte aufnehmen kann, welches im Folgenden von dem OCRProcesor verarbeitet wird. Dieser gibt als Ergebnis eine Liste von Getränken und deren Preisen zurück. Die Ergebnisse können nachträglich noch in einer weiteren Activity bearbeitet werden, bevor sie abschließend an den Datenbankserver gesendet werden.
 
-# OCRProcessor
+# OCR-Processor
 
-Der OCRProcessor nutzt hierfür die Texterkennung der Google Vision API. 
+Der OCR-Processor nutzt hierfür die Texterkennung der Google Vision API. 
 Das Ergebnis ist eine Liste von Textblöcken, diese besitzen eine Position, eine Größe und den umfassenden Text. 
 
 Als nächstes müssen die Getränke und deren Preise aus den Textblöcken bestimmt werden.
